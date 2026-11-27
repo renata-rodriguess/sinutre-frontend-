@@ -1,13 +1,13 @@
 import React from 'react';
+import { API_URL } from '../lib/api';
 
 export function LoginPage() {
   const handleGithubLogin = () => {
-    window.location.href = 'http://localhost:3333/auth/github';
+    window.location.href = `${API_URL}/auth/github`;
   };
 
   return (
     <div className="min-h-screen bg-[#EBE6DD] flex flex-col justify-between p-6 md:p-12 relative overflow-hidden">
-      
       <div className="relative z-10 flex items-center gap-3">
         <h1 className="text-3xl md:text-4xl font-bold text-[#3B4E27] tracking-tight">
           SiNutre
@@ -15,12 +15,11 @@ export function LoginPage() {
       </div>
 
       <div className="relative z-10 flex-1 flex flex-col md:flex-row items-center justify-between max-w-6xl mx-auto w-full py-8 gap-12">
-        
         <div className="w-full md:w-1/2 flex justify-center items-center">
           <div className="relative p-3 bg-transparent rounded-3xl border-2 border-[#556B2F] shadow-sm flex flex-col items-center max-w-md w-full">
-            <img 
-              src="/vida saudável.png" 
-              alt="Alimentação e Saúde SiNutre" 
+            <img
+              src="/vida saudável.png"
+              alt="Alimentação e Saúde SiNutre"
               className="w-full h-auto object-contain max-h-[350px] rounded-2xl"
               onError={(e) => {
                 (e.target as HTMLElement).style.display = 'none';
@@ -49,11 +48,9 @@ export function LoginPage() {
             </button>
           </div>
         </div>
-
       </div>
 
-      <div className="relative z-10 w-full max-w-4xl mx-auto mt-8 pt-6 border-t border-[#D5CEBF] flex flex-col md:flex-row items-center justify-around gap-6 text-center text-sm font-medium text-[#4A5D33]">
-        
+      <div className="relative z-10 w-full max-w-4xl mx-auto mt-8 pt-6 border-t border-[#D5CEBF] flex flex-col md:flex-row items-center justify-around gap-6 text-center text-sm font-medium text-[#4A5D33">
         <div className="flex items-center gap-3">
           <span>Alimentação Equilibrada</span>
         </div>
@@ -72,9 +69,7 @@ export function LoginPage() {
           </svg>
           <span>Mais Saúde para Você</span>
         </div>
-
       </div>
-
     </div>
   );
 }
