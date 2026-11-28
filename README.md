@@ -1,49 +1,16 @@
-# Nutridash
-
-Dashboard de nutrição em React, convertido a partir do protótipo HTML original
-em `../Nutridash`. Toda a estilização foi migrada para Tailwind CSS (com daisyUI
-v5 como plugin) e a UI foi quebrada em componentes reutilizáveis.
-
-## Stack
-
-- Vite 6 + React 19 + TypeScript
-- Tailwind CSS v4 (via `@tailwindcss/vite`)
-- daisyUI v5 (plugin do Tailwind)
-- @phosphor-icons/react para os ícones
-- ESLint 9 (flat config) + typescript-eslint
-
-## Estrutura
-
-```
-src/
-├── components/
-│   ├── cards/      # AddMealCard, TotalMealsCard
-│   ├── forms/      # FormField
-│   ├── layout/     # Sidebar, SidebarBrand, SidebarItem, Header
-│   ├── macros/     # MacroStat, MacroStatsBar
-│   ├── meals/      # MealActionButton, MealFab, MealsList/Table…
-│   └── modal/      # AddMealModal e suas sub-partes
-├── constants/      # MEAL_CATEGORIES, NAV_ITEMS
-├── data/           # mocks de usuário, macros e refeições
-├── hooks/          # useMealModal
-├── pages/          # DashboardPage
-├── styles/         # tailwind + tema sinutre
-├── types/          # tipos de domínio
-├── App.tsx
-└── main.tsx
-```
-
-## Scripts
-
-```bash
-npm install     # instala dependências
-npm run dev     # servidor de desenvolvimento (vite)
-npm run build   # build de produção (tsc -b + vite build)
-npm run lint    # ESLint em todo o projeto
-npm run preview # preview do build
-```
-
-## Tema
-
-O tema customizado `sinutre` (paleta verde) está definido em
-`src/styles/theme.css` usando a sintaxe `@plugin 'daisyui/theme'` do daisyUI v5.
+funcionalidades implementadas
+Meta de água
+Flashcards para incentivar a prática de exercícios físicos
+Alterar um alimento cadastrado na página de alimentos 
+Excluir um alimento cadastrado na página de alimentos
+Validação de dados no cadastro e/ou alteração do alimento 
+Cadastrar dados complementares do usuário logado (meta calórica, altura e peso)
+Exibir a meta calórica no dashboard, depois de cadastrada pelo usuário e
+armazenada no banco de dados
+Sinalizar quando a meta calórica diária for ultrapassada
+Criar uma página de métricas, acessada pelo menu, com dois componentes: IMC e
+média calórica
+Exibir o IMC do usuário e sinalizar em qual faixa ele se encontra 
+Exibir a média calórica dos últimos sete dias e sua relação com a meta estabelecida
+Permitir que o usuário faça logout
+Mudar as cores da interface
