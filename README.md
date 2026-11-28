@@ -1,6 +1,6 @@
 funcionalidades implementadas:
 
-Meta  de água
+Meta de água
 
 Flashcards para incentivar a prática de exercícios físicos
 
